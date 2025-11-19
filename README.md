@@ -86,7 +86,7 @@ root@ax650 ~/yongqiang/gemma-3-1b-it.axera/python # tree -L 2 .
 ├── modeling_gemma3.py
 ├── modeling_qwen3.py
 └── utils
-    ├── infer_func.py
+    └── infer_func.py
 ```
 
 ## 上板部署

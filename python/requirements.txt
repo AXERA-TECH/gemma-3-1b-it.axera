@@ -1,0 +1,6 @@
+ml_dtypes==0.5.1
+numpy==2.3.5
+torch==2.5.1
+tqdm==4.67.1
+transformers==4.57.1
+axengine==0.1.3
